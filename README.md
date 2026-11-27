@@ -39,51 +39,54 @@ AI101-ML-Assignment-70177776/
 ├── AI_DISCLOSURE.md
 ├── requirements.txt
 ├── .gitignore
-├── A1_Breast_Cancer/
-│   ├── A1_notebook.ipynb
-│   ├── report/70177776_A1_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── A2_Concrete_Strength/
-│   ├── A2_notebook.ipynb
-│   ├── report/70177776_A2_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── A3_Dry_Bean/
-│   ├── A3_notebook.ipynb
-│   ├── report/70177776_A3_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── B1_Fake_Job_Postings/
-│   ├── B1_notebook.ipynb
-│   ├── report/70177776_B1_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── B2_Wine_Reviews/
-│   ├── B2_notebook.ipynb
-│   ├── report/70177776_B2_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── B3_Clothing_Reviews/
-│   ├── B3_notebook.ipynb
-│   ├── report/70177776_B3_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── C1_EnUr_Translation/
-│   ├── C1_notebook.ipynb
-│   ├── report/70177776_C1_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-├── C2_News_Summarisation/
-│   ├── C2_notebook.ipynb
-│   ├── report/70177776_C2_Report.pdf
-│   ├── figures/
-│   └── data/README.md
-└── C3_Image_Captioning/
-    ├── C3_notebook.ipynb
-    ├── report/70177776_C3_Report.pdf
-    ├── figures/
-    └── data/README.md
+├── Pool A/
+│   ├── A1_Breast_Cancer/
+│   │   ├── A1_notebook.ipynb
+│   │   ├── report/70177776_A1_Report.pdf
+│   │   ├── figures/
+│   │   └── data/README.md
+│   ├── A2_Concrete_Strength/
+│   │   ├── A2_notebook.ipynb
+│   │   ├── report/70177776_A2_Report.pdf
+│   │   ├── figures/
+│   │   └── data/README.md
+│   └── A3_Dry_Bean/
+│       ├── A3_notebook.ipynb
+│       ├── report/70177776_A3_Report.pdf
+│       ├── figures/
+│       └── data/README.md
+├── Pool B/
+│   ├── B1_Fake_Job_Postings/
+│   │   ├── B1_notebook.ipynb
+│   │   ├── report/70177776_B1_Report.pdf
+│   │   ├── figures/
+│   │   └── data/README.md
+│   ├── B2_Wine_Reviews/
+│   │   ├── B2_notebook.ipynb
+│   │   ├── report/70177776_B2_Report.pdf
+│   │   ├── figures/
+│   │   └── data/README.md
+│   └── B3_Clothing_Reviews/
+│       ├── B3_notebook.ipynb
+│       ├── report/70177776_B3_Report.pdf
+│       ├── figures/
+│       └── data/README.md
+└── Pool C/
+    ├── C1_EnUr_Translation/
+    │   ├── C1_notebook.ipynb
+    │   ├── report/70177776_C1_Report.pdf
+    │   ├── figures/
+    │   └── data/README.md
+    ├── C2_News_Summarisation/
+    │   ├── C2_notebook.ipynb
+    │   ├── report/70177776_C2_Report.pdf
+    │   ├── figures/
+    │   └── data/README.md
+    └── C3_Image_Captioning/
+        ├── C3_notebook.ipynb
+        ├── report/70177776_C3_Report.pdf
+        ├── figures/
+        └── data/README.md
 ```
 
 ## How to Run
